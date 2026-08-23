@@ -1,3 +1,2 @@
 This is my first GitHub file for the Classic Machine Learning course.
-Hello from Jennifer Ray
-Hello from Marcus Wilbanks
+Hello from Zayaan Ahmed
